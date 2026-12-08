@@ -94,6 +94,28 @@
 <span id="_CPPv3NK17CutterApplication7getArgsEv"></span><span id="_CPPv2NK17CutterApplication7getArgsEv"></span><span id="CutterApplication::getArgsC"></span><span class="target" id="classCutterApplication_1a14ff8a822dd86b48cbc52327a6a9a70a"></span><span class="n"><span class="pre">QStringList</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">getArgs</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK17CutterApplication7getArgsEv" title="Link to this definition">¶</a><br /></dt>
 <dd></dd></dl>
 
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N17CutterApplication14getDecompilersEv">
+<span id="_CPPv3N17CutterApplication14getDecompilersEv"></span><span id="_CPPv2N17CutterApplication14getDecompilersEv"></span><span id="CutterApplication::getDecompilers"></span><span class="target" id="classCutterApplication_1a10030e394e83e246d8560870fee088f9"></span><span class="n"><span class="pre">QList</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="../common/classDecompiler.html#_CPPv410Decompiler" title="Decompiler"><span class="n"><span class="pre">Decompiler</span></span></a><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">getDecompilers</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N17CutterApplication14getDecompilersEv" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N17CutterApplication17getDecompilerByIdERK7QString">
+<span id="_CPPv3N17CutterApplication17getDecompilerByIdERK7QString"></span><span id="_CPPv2N17CutterApplication17getDecompilerByIdERK7QString"></span><span id="CutterApplication::getDecompilerById__QStringCR"></span><span class="target" id="classCutterApplication_1af8757a776d539296194b450f6831e6ed"></span><a class="reference internal" href="../common/classDecompiler.html#_CPPv410Decompiler" title="Decompiler"><span class="n"><span class="pre">Decompiler</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">getDecompilerById</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">QString</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">id</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N17CutterApplication17getDecompilerByIdERK7QString" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N17CutterApplication18registerDecompilerEP10Decompiler">
+<span id="_CPPv3N17CutterApplication18registerDecompilerEP10Decompiler"></span><span id="_CPPv2N17CutterApplication18registerDecompilerEP10Decompiler"></span><span id="CutterApplication::registerDecompiler__DecompilerP"></span><span class="target" id="classCutterApplication_1ab49552bd15305c4f1c305c8823f8b040"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">registerDecompiler</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="../common/classDecompiler.html#_CPPv410Decompiler" title="Decompiler"><span class="n"><span class="pre">Decompiler</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">decompiler</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N17CutterApplication18registerDecompilerEP10Decompiler" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Register a new decompiler</p>
+<p>The decompiler must have a unique id, otherwise this method will fail. The decompiler’s parent will be set to this <a class="reference internal" href="../core/classRizinWrapper.html#classRizinWrapper"><span class="std std-ref">RizinWrapper</span></a> instance, so it will automatically be freed later.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>whether the decompiler was registered successfully </p>
+</dd>
+</dl>
+</dd></dl>
+
 </div>
 </dd></dl>
 

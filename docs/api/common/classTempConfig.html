@@ -59,7 +59,7 @@
 <dd><p>Class for temporary modifying Rizin <code class="docutils literal notranslate"><span class="pre">e</span></code> configuration. </p>
 <p>Modified values will be restored at the end of scope. This is useful when using a Rizin command that can only be configured using <code class="docutils literal notranslate"><span class="pre">e</span></code> configuration and doesn’t accept arguments. TempConfig::set calls can be chained. If a command or Rizin method accepts arguments directly it is preferred to use those instead of temporary modifying global configuration.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
-    <span class="n">TempConfig</span> <span class="n">tempConfig</span><span class="p">;</span>
+<span class="n">TempConfig</span> <span class="n">tempConfig</span><span class="p">;</span>
     <span class="n">tempConfig</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s2">&quot;asm.arch&quot;</span><span class="p">,</span> <span class="s2">&quot;x86&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s2">&quot;asm.comments&quot;</span><span class="p">,</span> <span class="n">false</span><span class="p">);</span>
 <span class="o">//</span> <span class="n">config</span> <span class="n">automatically</span> <span class="n">restored</span> <span class="n">at</span> <span class="n">the</span> <span class="n">end</span> <span class="n">of</span> <span class="n">scope</span>
 <span class="p">}</span>
@@ -69,7 +69,13 @@
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N10TempConfig10TempConfigEv">
-<span id="_CPPv3N10TempConfig10TempConfigEv"></span><span id="_CPPv2N10TempConfig10TempConfigEv"></span><span id="TempConfig::TempConfig"></span><span class="target" id="classTempConfig_1ae03d7c3860fff817829b07b955d3a1d8"></span><span class="sig-name descname"><span class="n"><span class="pre">TempConfig</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">default</span></span><a class="headerlink" href="#_CPPv4N10TempConfig10TempConfigEv" title="Link to this definition">¶</a><br /></dt>
+<span id="_CPPv3N10TempConfig10TempConfigEv"></span><span id="_CPPv2N10TempConfig10TempConfigEv"></span><span id="TempConfig::TempConfig"></span><span class="target" id="classTempConfig_1a598e44a158b01574602445cc21c892a0"></span><span class="sig-name descname"><span class="n"><span class="pre">TempConfig</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N10TempConfig10TempConfigEv" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Modifies the configuration of the current session. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N10TempConfig10TempConfigEP7Session">
+<span id="_CPPv3N10TempConfig10TempConfigEP7Session"></span><span id="_CPPv2N10TempConfig10TempConfigEP7Session"></span><span id="TempConfig::TempConfig__SessionP"></span><span class="target" id="classTempConfig_1ab2217eba12cbfcb57cc890e22b64aa7c"></span><span class="k"><span class="pre">explicit</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TempConfig</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">Session</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">session</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N10TempConfig10TempConfigEP7Session" title="Link to this definition">¶</a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">

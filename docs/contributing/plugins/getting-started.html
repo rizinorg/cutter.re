@@ -233,7 +233,7 @@ This can be done like the following:</p>
 </pre></div>
 </div>
 <p>First, we move the update code to a separate method.
-Then we call <code class="docutils literal notranslate"><span class="pre">cutter.core()</span></code>, which returns the global instance of <code class="docutils literal notranslate"><span class="pre">CutterCore</span></code>.
+Then we call <code class="docutils literal notranslate"><span class="pre">cutter.core()</span></code>, which returns the <code class="docutils literal notranslate"><span class="pre">RizinWrapper</span></code> of the current session.
 This class provides the Qt signal <code class="docutils literal notranslate"><span class="pre">seekChanged(RVA)</span></code>, which is emitted every time the current seek changes.
 We can simply connect this signal to our method and our widget will update as we expect it to:</p>
 <img alt="../../_images/disasm-dynamic.png" src="../../_images/disasm-dynamic.png" />

@@ -1,4 +1,0 @@
-RzCoreLocked
-============
-
-.. doxygenclass:: RzCoreLocked
