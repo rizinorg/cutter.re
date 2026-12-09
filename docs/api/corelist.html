@@ -297,7 +297,7 @@
 <li class="toctree-l3"><a class="reference internal" href="core/classMainWindow.html#_CPPv4N10MainWindow9lockDocksEb"><code class="docutils literal notranslate"><span class="pre">lockDocks</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classMainWindow.html#_CPPv4N10MainWindow26onActionRunScriptTriggeredEv"><code class="docutils literal notranslate"><span class="pre">onActionRunScriptTriggered</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classMainWindow.html#_CPPv4N10MainWindow16toggleResponsiveEb"><code class="docutils literal notranslate"><span class="pre">toggleResponsive</span></code></a></li>
-<li class="toctree-l3"><a class="reference internal" href="core/classMainWindow.html#_CPPv4N10MainWindow17openNewFileFailedEv"><code class="docutils literal notranslate"><span class="pre">openNewFileFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/classMainWindow.html#_CPPv4N10MainWindow17openNewFileFailedERK7QString"><code class="docutils literal notranslate"><span class="pre">openNewFileFailed</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classMainWindow.html#_CPPv4N10MainWindow14toggleOverviewEbP11GraphWidget"><code class="docutils literal notranslate"><span class="pre">toggleOverview</span></code></a></li>
 </ul>
 </li>
@@ -419,6 +419,8 @@
 <li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper17setAnalysisMethodERK7QStringRK25AnalysisMethodDescription"><code class="docutils literal notranslate"><span class="pre">setAnalysisMethod()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper8loadFileERK7QString4ut644ut64iibRK7QString"><code class="docutils literal notranslate"><span class="pre">loadFile()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper7tryFileERK7QStringb"><code class="docutils literal notranslate"><span class="pre">tryFile()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper14getSubBinariesERK7QString"><code class="docutils literal notranslate"><span class="pre">getSubBinaries()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper15selectSubBinaryEi"><code class="docutils literal notranslate"><span class="pre">selectSubBinary()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper7mapFileERK7QString3RVA"><code class="docutils literal notranslate"><span class="pre">mapFile()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper10loadScriptERK7QString"><code class="docutils literal notranslate"><span class="pre">loadScript()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/classRizinWrapper.html#_CPPv4N12RizinWrapper12isFileLoadedEv"><code class="docutils literal notranslate"><span class="pre">isFileLoaded()</span></code></a></li>
@@ -1142,6 +1144,19 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="core/structSubBinaryDescription.html">SubBinaryDescription</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv420SubBinaryDescription"><code class="docutils literal notranslate"><span class="pre">SubBinaryDescription</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv4N20SubBinaryDescription5indexE"><code class="docutils literal notranslate"><span class="pre">index</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv4N20SubBinaryDescription4archE"><code class="docutils literal notranslate"><span class="pre">arch</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv4N20SubBinaryDescription4bitsE"><code class="docutils literal notranslate"><span class="pre">bits</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv4N20SubBinaryDescription7machineE"><code class="docutils literal notranslate"><span class="pre">machine</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv4N20SubBinaryDescription6offsetE"><code class="docutils literal notranslate"><span class="pre">offset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv4N20SubBinaryDescription4sizeE"><code class="docutils literal notranslate"><span class="pre">size</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html#_CPPv4N20SubBinaryDescription9bigEndianE"><code class="docutils literal notranslate"><span class="pre">bigEndian</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="core/structSymbolDescription.html">SymbolDescription</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="core/structSymbolDescription.html#_CPPv417SymbolDescription"><code class="docutils literal notranslate"><span class="pre">SymbolDescription</span></code></a><ul>
 <li class="toctree-l3"><a class="reference internal" href="core/structSymbolDescription.html#_CPPv4N17SymbolDescription5vaddrE"><code class="docutils literal notranslate"><span class="pre">vaddr</span></code></a></li>
@@ -1287,6 +1302,7 @@
 <li class="toctree-l3"><a class="reference internal" href="core/structSectionDescription.html">SectionDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/structSegmentDescription.html">SegmentDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/structStringDescription.html">StringDescription</a></li>
+<li class="toctree-l3"><a class="reference internal" href="core/structSubBinaryDescription.html">SubBinaryDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/structSymbolDescription.html">SymbolDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/structThreadDescription.html">ThreadDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="core/structTypeDescription.html">TypeDescription</a></li>

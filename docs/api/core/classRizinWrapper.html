@@ -830,6 +830,30 @@
 <dd></dd></dl>
 
 <dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RizinWrapper14getSubBinariesERK7QString">
+<span id="_CPPv3N12RizinWrapper14getSubBinariesERK7QString"></span><span id="_CPPv2N12RizinWrapper14getSubBinariesERK7QString"></span><span id="RizinWrapper::getSubBinaries__QStringCR"></span><span class="target" id="classRizinWrapper_1adc819322ccc8560d93f3e7c66df6d0ca"></span><span class="n"><span class="pre">QList</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="structSubBinaryDescription.html#_CPPv420SubBinaryDescription" title="SubBinaryDescription"><span class="n"><span class="pre">SubBinaryDescription</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">getSubBinaries</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">QString</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">path</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RizinWrapper14getSubBinariesERK7QString" title="Link to this definition">¶</a><br /></dt>
+<dd><p>List the binaries inside a container file (e.g. fat Mach-O). </p>
+<p>Uses a temporary RzBin, so the currently loaded file is not affected.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>one entry per sub-binary, empty if the file is not a container </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N12RizinWrapper15selectSubBinaryEi">
+<span id="_CPPv3N12RizinWrapper15selectSubBinaryEi"></span><span id="_CPPv2N12RizinWrapper15selectSubBinaryEi"></span><span id="RizinWrapper::selectSubBinary__i"></span><span class="target" id="classRizinWrapper_1a27511a8a0638588fc1aee1921cb3f6c1"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">selectSubBinary</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">index</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RizinWrapper15selectSubBinaryEi" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Select the sub-binary at <em>index</em> of the loaded container file,. </p>
+<p>similar to <code class="docutils literal notranslate"><span class="pre">obs</span></code> command. <em>index</em> is SubBinaryDescription::index.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>false if there is no such sub-binary or it could not be loaded </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N12RizinWrapper7mapFileERK7QString3RVA">
 <span id="_CPPv3N12RizinWrapper7mapFileERK7QString3RVA"></span><span id="_CPPv2N12RizinWrapper7mapFileERK7QString3RVA"></span><span id="RizinWrapper::mapFile__QStringCR.RVA"></span><span class="target" id="classRizinWrapper_1a7d2232861c0539a0e941c15301fb7439"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mapFile</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">QString</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">path</span></span>, <span class="n"><span class="pre">RVA</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">mapaddr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N12RizinWrapper7mapFileERK7QString3RVA" title="Link to this definition">¶</a><br /></dt>
 <dd><p>Maps a file using Rizin API. </p>
@@ -2333,6 +2357,7 @@
 <li class="toctree-l3"><a class="reference internal" href="structSectionDescription.html">SectionDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structSegmentDescription.html">SegmentDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structStringDescription.html">StringDescription</a></li>
+<li class="toctree-l3"><a class="reference internal" href="structSubBinaryDescription.html">SubBinaryDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structSymbolDescription.html">SymbolDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structThreadDescription.html">ThreadDescription</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structTypeDescription.html">TypeDescription</a></li>
