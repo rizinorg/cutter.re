@@ -1,0 +1,4 @@
+SubBinarySelectorDialog
+=======================
+
+.. doxygenclass:: SubBinarySelectorDialog

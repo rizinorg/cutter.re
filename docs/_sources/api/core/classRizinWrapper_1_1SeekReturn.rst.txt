@@ -1,0 +1,4 @@
+RizinWrapper::SeekReturn
+========================
+
+.. doxygenclass:: RizinWrapper::SeekReturn

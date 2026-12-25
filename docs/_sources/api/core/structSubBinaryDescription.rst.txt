@@ -1,0 +1,4 @@
+SubBinaryDescription
+====================
+
+.. doxygenstruct:: SubBinaryDescription
