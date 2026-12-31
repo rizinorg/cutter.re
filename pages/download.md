@@ -31,6 +31,16 @@ permalink: /download/
                   <div class="m-t-30">
                   <p>If you want to build Cutter from source, check out the <a href="/docs/building.html" target="_blank">build page.</a></p>
                   </div>
+                  <div class="m-t-30">
+                     <p>Also available from package managers:</p>
+                     <ul>
+                        <li><a href="https://flathub.org/apps/re.rizin.cutter" target="_blank" rel="noopener">Flathub (Flatpak)</a> for Linux</li>
+                        <li><a href="https://github.com/rizinorg/cutter/releases/" target="_blank" rel="noopener">AppImage</a> for Linux (in the latest release assets)</li>
+                        <li><a href="https://software.opensuse.org/download/package?package=cutter-re&project=home%3ARizinOrg" target="_blank" rel="noopener">OBS packages</a> for several Linux distributions</li>
+                        <li><a href="https://formulae.brew.sh/cask/cutter" target="_blank" rel="noopener">Homebrew</a> for macOS (<code>brew install --cask cutter</code>)</li>
+                        <li><a href="https://community.chocolatey.org/packages/cutter" target="_blank" rel="noopener">Chocolatey</a> for Windows (<code>choco install cutter</code>)</li>
+                     </ul>
+                  </div>
                </div>
             </div>
             <div class="col-md-3 offset-lg-2">
